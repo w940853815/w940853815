@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-    <img alt="wrd (w940853815) — FIT2ClOUD, Beijing; JumpServer contributor. Project stack: Python, Django, Go, Vue, JavaScript, TypeScript. Email: w940853815@gmail.com. Public repos: 107; contributed: 22; stars: 21; commits: 6195; followers: 15; following: 81; net lines: 128527 (171942 added, 43415 deleted); merged PRs: 54; WakaTime: 996 hrs 57 mins. Updated 2026-12-20 12:53 CST." src="./assets/profile.svg" width="100%">
+    <img alt="wrd (w940853815) — FIT2ClOUD, Beijing; JumpServer contributor. Project stack: Python, Django, Go, Vue, JavaScript, TypeScript. Email: w940853815@gmail.com. Public repos: 107; contributed: 22; stars: 21; commits: 6196; followers: 15; following: 81; net lines: 128527 (171942 added, 43415 deleted); merged PRs: 54; WakaTime: 999 hrs. Updated 2026-12-21 13:30 CST." src="./assets/profile.svg" width="100%">
   </picture>
 </a>
 
